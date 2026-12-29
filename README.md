@@ -1,10 +1,16 @@
 # atlas-087-wetreverb
 
-80s 5-mode 24 kHz / 12-bit rack digital reverb
+**Quantized hall** · Choose between five vintage digital spaces.
+
+![Atlas 087 Quantized hall CLAP editor with Program, Size, Damping and Blend controls](docs/screenshot.png)
+
+[More in Reverb and space](https://github.com/offlineartisan/gedk-atlas#reverb-and-space) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [yonie/WetReverb](https://github.com/yonie/WetReverb) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — 80s 5-mode 24 kHz / 12-bit rack digital reverb
 
 ## Download (Linux & macOS CLAP)
 
